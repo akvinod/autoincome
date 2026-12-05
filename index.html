@@ -1,0 +1,22 @@
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head> \<meta charset="UTF-8"> \<meta name="viewport" content="width=device-width, initial-scale=1"> \<title>AutoIncome – Smart Buying Guides\</title> \<style> body{margin:0;font-family\:Arial,sans-serif;background:#f4f7f5;color:#172b25} header{background:#fff;padding:18px 7%;display\:flex;justify-content\:space-between;align-items\:center} .logo{font-size:25px;font-weight\:bold;color:#14735c} select,input{padding:11px;border:1px solid #ccc;border-radius:7px} .hero{background:#dff1e9;padding:55px 7%} h1{font-size:36px;max-width:650px} .hero p{font-size:18px;max-width:650px;line-height:1.6} main{padding:25px 7%} .grid{display\:grid;grid-template-columns\:repeat(auto-fit,minmax(210px,1fr));gap:16px} .card{background\:white;padding:22px;border-radius:12px;border:1px solid #e2e9e5} .card h3{color:#14735c} footer{background:#172b25;color\:white;padding:25px 7%;margin-top:30px} button{background:#14735c;color\:white;padding:12px 18px;border:0;border-radius:7px} \</style> \</head> \<body> \<header> \<div class="logo">AutoIncome\</div> \<select id="language" onchange="changeLanguage()"> \<option value="en">English\</option> \<option value="hi">हिन्दी\</option> \<option value="mr">मराठी\</option> \</select> \</header>
+
+\<div class="hero"> \<h1 id="headline">Make smarter buying decisions. Save time and money.\</h1> \<p id="intro">Independent guides, comparisons and useful information about electronics, home appliances, smart homes and personal care.\</p> \<input id="search" placeholder="Search categories..." oninput="searchCategories()"> \</div>
+
+\<main> \<h2 id="categoryHeading">Explore Categories\</h2> \<div class="grid" id="categories"> \<div class="card">\<h3>Electronics & Gadgets\</h3>\<p>Buying guides for phones, computers and everyday technology.\</p>\</div> \<div class="card">\<h3>Home Appliances\</h3>\<p>Air conditioners, refrigerators, washing machines and more.\</p>\</div> \<div class="card">\<h3>Smart Home\</h3>\<p>Smart devices, home improvement and useful technology.\</p>\</div> \<div class="card">\<h3>Personal Care\</h3>\<p>Practical grooming and personal-care product guides.\</p>\</div> \<div class="card">\<h3>Household Essentials\</h3>\<p>Useful products and ideas for everyday living.\</p>\</div> \</div>
+
+\<h2>Latest Guides\</h2> \<div class="grid"> \<div class="card">\<h3>How to choose the right product\</h3>\<p>Compare price, warranty, reliability and features before buying.\</p>\</div> \<div class="card">\<h3>Save electricity at home\</h3>\<p>Understand energy ratings and running costs.\</p>\</div> \<div class="card">\<h3>Smart home essentials\</h3>\<p>Learn what is useful, compatible and worth buying.\</p>\</div> \</div>
+
+\<div class="card" style="margin-top:25px">
+\<h2>About AutoIncome\</h2>
+\<p>Our goal is to make everyday buying decisions easier through clear, practical and independent information.\</p>
+\<p>\<small>Disclosure: Some future links may be affiliate links. We may earn a commission if you purchase through them, at no additional cost to you.\</small>\</p>
+\</div>
+\</main>
+
+\<footer>© 2026 AutoIncome. All rights reserved.\</footer>
+
+\<script> function searchCategories(){ let q=document.getElementById('search').value.toLowerCase(); document.querySelectorAll('#categories .card').forEach(c=>{ c.style.display=c.innerText.toLowerCase().includes(q)?'':'none'; }); } function changeLanguage(){ let l=document.getElementById('language').value; let t={ en:['Make smarter buying decisions. Save time and money.','Independent guides, comparisons and useful information about electronics, home appliances, smart homes and personal care.','Explore Categories'], hi:['समझदारी से खरीदारी करें। समय और पैसे बचाएं।','इलेक्ट्रॉनिक्स, घरेलू उपकरणों और व्यक्तिगत देखभाल के लिए उपयोगी जानकारी और मार्गदर्शक।','श्रेणियां देखें'], mr:['खरेदीचे योग्य निर्णय घ्या. वेळ आणि पैसे वाचवा.','इलेक्ट्रॉनिक्स, घरगुती उपकरणे आणि वैयक्तिक काळजीसाठी उपयुक्त माहिती आणि मार्गदर्शक.','विभाग पाहा'] }; document.getElementById('headline').innerText=t[l][0]; document.getElementById('intro').innerText=t[l][1]; document.getElementById('categoryHeading').innerText=t[l][2]; } \</script>
+
+\</body> \</html>
